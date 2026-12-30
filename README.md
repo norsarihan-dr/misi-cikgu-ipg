@@ -1,6 +1,6 @@
 # Misi Cikgu IPG
 
-Game 3D dalam pelayar untuk bakal guru: 3 musim, 8 misi dan 25 dilema seorang cikgu.
+Game 3D dalam pelayar untuk bakal guru: 4 musim, 9 misi dan 28 dilema seorang cikgu.
 
 Projek perintis IPGKS. Developed by: Dr. Norsarihan Ahmad
 
