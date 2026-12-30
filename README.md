@@ -9,6 +9,7 @@ Projek perintis IPGKS. Developed by: Dr. Norsarihan Ahmad
 - `index.html`: game
 - `three.min.js`: enjin 3D Three.js r147 (lesen MIT, lihat `LICENSE-three.txt`)
 - `kongsi.jpg`: gambar yang muncul apabila pautan dikongsi
+- `poster/`: poster A4 dan gambar status untuk promosi
 - `juara.txt`: kod markah untuk papan juara bersama
 
 ## Kemas kini papan juara
