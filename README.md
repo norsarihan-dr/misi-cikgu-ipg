@@ -1,1 +1,20 @@
-# misi-cikgu-ipg
+# Misi Cikgu IPG
+
+Game 3D dalam pelayar untuk bakal guru: 3 musim, 8 misi dan 25 dilema seorang cikgu.
+
+Projek perintis IPGKS. Developed by: Dr. Norsarihan Ahmad
+
+## Fail
+
+- `index.html`: game
+- `three.min.js`: enjin 3D Three.js r147 (lesen MIT, lihat `LICENSE-three.txt`)
+- `kongsi.jpg`: gambar yang muncul apabila pautan dikongsi
+- `juara.txt`: kod markah untuk papan juara bersama
+
+## Kemas kini papan juara
+
+1. Buka `juara.txt` dan tekan ikon pensel.
+2. Tampal kod markah pelajar (bermula dengan `MCI-`) di bahagian bawah.
+3. Tekan **Commit changes**. Papan juara berubah dalam beberapa minit.
+
+Repositori ini umum, jadi gunakan nama panggilan sahaja dan jangan masukkan nama penuh, nombor kad pengenalan atau nombor telefon.
