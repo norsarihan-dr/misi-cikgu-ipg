@@ -8,6 +8,7 @@ Projek perintis IPGKS. Developed by: Dr. Norsarihan Ahmad
 
 - `index.html`: game
 - `three.min.js`: enjin 3D Three.js r147 (lesen MIT, lihat `LICENSE-three.txt`)
+- Peta negeri dalam `index.html`: diringkaskan daripada Datamaps (lesen MIT, lihat `LICENSE-datamaps.txt`)
 - `aset/aset.glb`: model kereta terperinci, dimampat dengan Draco
 - `aset/melodi.mp3`, `bas.mp3`, `rentak.mp3`: tiga stem muzik asal untuk game ini
 - `aset/draco_*`: penyahmampat Draco daripada Google (lesen Apache 2.0)
